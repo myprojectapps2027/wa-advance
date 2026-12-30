@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wa-advance-v6';
+const CACHE_NAME = 'wa-advance-v7';
 const PRECACHE_ASSETS = [
   './',
   './index.html',
